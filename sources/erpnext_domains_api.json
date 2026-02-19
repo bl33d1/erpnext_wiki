@@ -1,0 +1,82 @@
+[
+  {
+    "name": "__init__.py",
+    "path": "erpnext/domains/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "size": 0,
+    "url": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/__init__.py?ref=version-15",
+    "html_url": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/__init__.py",
+    "git_url": "https://api.github.com/repos/frappe/erpnext/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "download_url": "https://raw.githubusercontent.com/frappe/erpnext/version-15/erpnext/domains/__init__.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/__init__.py?ref=version-15",
+      "git": "https://api.github.com/repos/frappe/erpnext/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "html": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/__init__.py"
+    }
+  },
+  {
+    "name": "distribution.py",
+    "path": "erpnext/domains/distribution.py",
+    "sha": "5953c4e2a423a22db05124d732a6da4496a64845",
+    "size": 271,
+    "url": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/distribution.py?ref=version-15",
+    "html_url": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/distribution.py",
+    "git_url": "https://api.github.com/repos/frappe/erpnext/git/blobs/5953c4e2a423a22db05124d732a6da4496a64845",
+    "download_url": "https://raw.githubusercontent.com/frappe/erpnext/version-15/erpnext/domains/distribution.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/distribution.py?ref=version-15",
+      "git": "https://api.github.com/repos/frappe/erpnext/git/blobs/5953c4e2a423a22db05124d732a6da4496a64845",
+      "html": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/distribution.py"
+    }
+  },
+  {
+    "name": "manufacturing.py",
+    "path": "erpnext/domains/manufacturing.py",
+    "sha": "08ed3cf92b5d4ea6e5bf34764420ddb803052eff",
+    "size": 435,
+    "url": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/manufacturing.py?ref=version-15",
+    "html_url": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/manufacturing.py",
+    "git_url": "https://api.github.com/repos/frappe/erpnext/git/blobs/08ed3cf92b5d4ea6e5bf34764420ddb803052eff",
+    "download_url": "https://raw.githubusercontent.com/frappe/erpnext/version-15/erpnext/domains/manufacturing.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/manufacturing.py?ref=version-15",
+      "git": "https://api.github.com/repos/frappe/erpnext/git/blobs/08ed3cf92b5d4ea6e5bf34764420ddb803052eff",
+      "html": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/manufacturing.py"
+    }
+  },
+  {
+    "name": "retail.py",
+    "path": "erpnext/domains/retail.py",
+    "sha": "8ea85f104077abfdbebdb375077fd19e0c8baa8e",
+    "size": 244,
+    "url": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/retail.py?ref=version-15",
+    "html_url": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/retail.py",
+    "git_url": "https://api.github.com/repos/frappe/erpnext/git/blobs/8ea85f104077abfdbebdb375077fd19e0c8baa8e",
+    "download_url": "https://raw.githubusercontent.com/frappe/erpnext/version-15/erpnext/domains/retail.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/retail.py?ref=version-15",
+      "git": "https://api.github.com/repos/frappe/erpnext/git/blobs/8ea85f104077abfdbebdb375077fd19e0c8baa8e",
+      "html": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/retail.py"
+    }
+  },
+  {
+    "name": "services.py",
+    "path": "erpnext/domains/services.py",
+    "sha": "8595c69aff469ff883a0141bd246bdc1a19d9f20",
+    "size": 286,
+    "url": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/services.py?ref=version-15",
+    "html_url": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/services.py",
+    "git_url": "https://api.github.com/repos/frappe/erpnext/git/blobs/8595c69aff469ff883a0141bd246bdc1a19d9f20",
+    "download_url": "https://raw.githubusercontent.com/frappe/erpnext/version-15/erpnext/domains/services.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/frappe/erpnext/contents/erpnext/domains/services.py?ref=version-15",
+      "git": "https://api.github.com/repos/frappe/erpnext/git/blobs/8595c69aff469ff883a0141bd246bdc1a19d9f20",
+      "html": "https://github.com/frappe/erpnext/blob/version-15/erpnext/domains/services.py"
+    }
+  }
+]
