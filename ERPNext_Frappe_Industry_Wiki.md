@@ -493,63 +493,76 @@ This section expands beyond the current catalog and focuses on where Frappe can 
 - Build shared integration toolkit (auth, retries, monitoring, mapping).
 - Build a reusable test harness for profile-level regression.
 
-## 17. Top 5 ROI Shortlist (Excluding Previously Covered Verticals)
+## 17. Top 5 ROI Shortlist (Deep Gemini Pass, Exact Opportunity List)
 
 Scope note:
 - Excluded by request: construction, grocery/retail, professional services, small manufacturing/job shop, education, healthcare, property/facilities.
-- Ranking is optimized for teams already proficient in Frappe coding.
-- Market evidence is US-leaning where official public data was strongest.
+- This ranking comes from a multi-pass Gemini workflow using the exact expansion list in Section 14.
+- `gemini-3-pro-preview` was capacity-constrained at runtime; heavy passes were executed on `gemini-2.5-pro`.
 
 ### 17.1 Weighted scoring model
-- Market pain intensity: 20%
-- Time-to-value for first paid deployment: 20%
-- Reuse of ERPNext/Frappe primitives: 15%
-- Integration complexity risk (lower risk = higher score): 15%
+- Pain intensity: 20%
+- Time-to-value: 20%
+- ERPNext/Frappe reuse: 15%
+- Integration risk inverse: 15%
 - Competitive whitespace: 10%
-- Expansion potential / upsell path: 10%
-- Compliance and operational lock-in moat: 10%
+- Expansion/upsell: 10%
+- Compliance/lock-in moat: 10%
 
-### 17.2 Final ranking
+### 17.2 Top 10 ranked opportunities
 
-| Rank | Vertical | Weighted ROI Score (0-10) | Why it ranks here |
-| :--- | :--- | :--- | :--- |
-| 1 | Equipment rental and tool hire | 7.7 | Strong recurring operational pain, high ERP reuse, and fast path to paid deployments. |
-| 2 | Regulated training and certification operators | 7.5 | Compliance-driven recurring demand with durable renewal workflows and good lock-in. |
-| 3 | Security guard operations | 7.4 | High worker churn/openings and schedule-critical operations fit Frappe workflow strengths well. |
-| 4 | Automotive workshop chains | 7.3 | Large service volume, strong workflow structure, and immediate digitization value for independents/chains. |
-| 5 | Ecommerce fulfillment micro-3PL | 7.2 | Persistent ecommerce throughput and SLA pressure; strong growth potential but integration-heavy. |
+| Rank | Vertical | Weighted score (0-10) |
+| :--- | :--- | :--- |
+| 1 | Specialty Food Processing SMBs | 8.10 |
+| 2 | Equipment Rental and Tool Hire | 7.90 |
+| 3 | Cold Storage Warehouse Operators | 7.80 |
+| 4 | Automotive Workshop Chains | 7.70 |
+| 5 | Renewable O&M Contractors | 7.65 |
+| 6 | Ecommerce Fulfillment Micro-3PL | 7.55 |
+| 7 | Waste Collection and Recycling | 7.20 |
+| 8 | Security Guard Operations | 7.10 |
+| 9 | Agriculture Input and Farm Advisory | 6.85 |
+| 10 | Last-mile Fleet and Courier SMEs | 6.75 |
 
-### 17.3 Per-vertical technical profile
+### 17.3 Final top 5 (ROI list)
 
-| Vertical | Acute demand signal | ERPNext/Frappe reuse core | Key custom app surface | Primary integrations | Complexity band | 6-week MVP target |
+| Rank | Vertical | Why now (technical-commercial) | 6-week MVP boundary | 90-day build extension | Main technical risk | Confidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Equipment rental and tool hire | ARA forecasts continued rental growth and high rental penetration trend. | Assets, Stock, Selling, Accounts, CRM | Rental contracts, check-in/out, meter billing, damage/claims | IoT meter feeds, e-sign, payment links | Medium (5/10) | Rental lifecycle + billing + utilization dashboard |
-| Regulated training and certification | OSHA training/cert pathways and compliance-driven training demand in multiple industries. | LMS/education patterns, HR, Projects, Accounts | Competency matrix, expiry/recert cycles, evidence vault | LMS, identity, e-sign, email/SMS | Medium-High (6/10) | Certification registry + renewal workflow + audit report |
-| Security guard operations | BLS shows large annual replacement openings in security roles; scheduling reliability is core pain. | HR, Projects, Accounts, Support | Roster engine, post assignment, patrol checkpoints, incident flow | Biometric/time devices, GPS/geofence, WhatsApp/SMS | Medium (6/10) | Shift roster + attendance proof + client invoice cycle |
-| Automotive workshop chains | BLS projects ~70k annual openings for auto techs; high volume service workflows need tighter systems. | Stock, Buying, Selling, Accounts, CRM | Repair orders, labor clocks, parts reservation, warranty flow | VIN/parts catalogs, payment terminals, messaging | Medium (6/10) | Work order + parts + labor + invoice + customer updates |
-| Ecommerce fulfillment micro-3PL | Census shows sustained ecommerce share growth; operators need SLA and client-level visibility. | Stock, Buying, Selling, Accounts, CRM | Client SLA engine, pick/pack waves, exceptions, reverse logistics | Marketplaces, carrier APIs, barcode scanning | High (7/10) | Inbound + pick/pack + ship + SLA dashboard for one client |
+| 1 | Specialty Food Processing SMBs | FSMA-style traceability pressure + strong batch/quality fit with ERP primitives | BOM/recipe + batch/lot tracking + QC template + batch stock reporting | forward/backward traceability, expiry/FEFO, scale integration, yield dashboards | multi-level batch/by-product modeling complexity | High |
+| 2 | Equipment Rental and Tool Hire | Strong utilization/billing pain, fast path to measurable ROI | rental asset status, booking calendar, rental contract workflow, utilization dashboard | recurring invoicing, usage-based rates, maintenance automation, customer portal | real-time availability and pricing logic correctness | High |
+| 3 | Cold Storage Warehouse Operators | High-value cold chain risk + compliance logging demand | warehouse zones + 3PL segregation + temperature log doctype + baseline WMS flow | IoT ingestion + alerting + pallet/LPN tracking + FEFO and customer SLA reporting | high-frequency sensor ingestion + event processing architecture | Medium-High |
+| 4 | Automotive Workshop Chains | High transaction volume and repeat service workflows with clear workflow digitalization | vehicle/service history, appointment calendar, repair order + parts/labor linkage, invoice flow | VIN decode, chain-wide parts visibility, reminders, supplier API integration | parts API/catalog reliability and ongoing data maintenance | High |
+| 5 | Renewable O&M Contractors | Rapid distributed asset base growth needs preventive + corrective orchestration | asset register + PM schedule + reactive work orders + visit tracking | offline technician workflows, SLA uptime reporting, SCADA-triggered tickets | offline sync and field reliability in low-connectivity environments | Medium-High |
 
-### 17.4 “Build first” sequence inside each top-5 vertical
+### 17.4 Stress-test rerank (execution reality check)
 
-| Vertical | Build first (Week 1-2) | Build second (Week 3-4) | Build third (Week 5-6) |
-| :--- | :--- | :--- | :--- |
-| Equipment rental and tool hire | Rental contract + asset availability | Check-out/check-in + meter capture | Billing engine + overdue and utilization alerts |
-| Regulated training and certification | Certification schema + competency graph | Renewal and expiry workflows | Audit evidence pack + compliance dashboards |
-| Security guard operations | Shift templates + post assignments | Attendance proof + patrol checkpoints | SLA billing and incident escalation flows |
-| Automotive workshop chains | Repair order and job statuses | Parts availability and labor timing | Customer comms + invoice automation + KPIs |
-| Ecommerce fulfillment micro-3PL | Client profile + SKU/slot model | Pick-pack-ship workflow + exceptions | SLA reporting + carrier integration hardening |
+| Scenario | 1 | 2 | 3 | 4 | 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Fastest cashflow (90 days) | Automotive Workshops | Equipment Rental | Specialty Food Processing | Renewable O&M | Cold Storage |
+| Strongest moat (2-3 years) | Cold Storage | Specialty Food Processing | Renewable O&M | Automotive Workshops | Equipment Rental |
+| Lowest implementation failure risk | Automotive Workshops | Equipment Rental | Renewable O&M | Specialty Food Processing | Cold Storage |
 
-### 17.5 Risks that could change this ranking
-- Rapid regulatory shifts that increase compliance scope for a lower-ranked vertical.
-- API access constraints from critical integration partners.
-- Unusually strong incumbent lock-in in a target niche/geography.
-- Poor data quality in legacy customer operations delaying implementation.
-- Team distraction from platform prerequisites (profile engine, integration toolkit, regression harness).
+### 17.5 Board-style recommendation (from adversarial pass)
+- Primary bet: Automotive Workshop Chains
+- Secondary bet: Equipment Rental and Tool Hire
+- Opportunistic bets: Renewable O&M, Specialty Food Processing
+- Drop for now: Cold Storage (high implementation and operational risk early)
 
-### 17.6 External evidence anchors used for ranking
-- U.S. Census Bureau quarterly e-commerce indicator (latest publication: November 25, 2025): https://www.census.gov/retail/ecommerce.html
-- BLS Occupational Outlook Handbook for Security Guards (openings and outlook): https://www.bls.gov/ooh/protective-service/security-guards.htm
-- BLS Occupational Outlook Handbook for Automotive Service Technicians and Mechanics: https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm
-- OSHA outreach training program reach (millions of workers trained, 2021-2025 aggregate): https://www.osha.gov/harwoodgrants/outreach
-- United Rentals investor releases (demand and utilization signals in rental sector): https://investors.unitedrentals.com
-- Ashtead/Sunbelt investor releases (North America rental demand commentary): https://ashtead-group.com/investors/results-centre
+### 17.6 Kill criteria summary (use before scaling)
+
+| Vertical | Early kill signal |
+| :--- | :--- |
+| Specialty Food Processing | onboarding >60 days and inability to pass pilot traceability audit |
+| Equipment Rental | <5% utilization lift in 90 days and >2% billing error rate |
+| Cold Storage | cannot run full inbound-putaway-pick-outbound cycle with near-perfect accuracy in pilot |
+| Automotive Workshops | time-to-invoice worsens after deployment and technician adoption stays low |
+| Renewable O&M | field crews reject mobile/offline workflow and dispatch optimization shows no measurable gain |
+
+### 17.7 External evidence anchors used
+- FDA FSMA food traceability rule: https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-food-traceability
+- U.S. Census e-commerce indicator: https://www.census.gov/retail/ecommerce.html
+- BLS automotive service technicians outlook: https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm
+- BLS security guards outlook: https://www.bls.gov/ooh/protective-service/security-guards.htm
+- Renewable O&M market commentary (Wood Mackenzie): https://www.woodmac.com/news/opinion/global-wind-and-solar-om-markets-to-double-by-2031/
+- Equipment rental market sources (industry/investor trend anchors): https://www.fortunebusinessinsights.com/equipment-rental-market-102736, https://investors.unitedrentals.com, https://ashtead-group.com/investors/results-centre
+- EU Ecodesign/ESPR context for digital product passport class: https://ec.europa.eu/growth/industry/sustainability/ecodesign-sustainable-products-regulation_en

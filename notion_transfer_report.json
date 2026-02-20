@@ -1,0 +1,458 @@
+{
+  "timestamp_utc": "2026-02-19 21:21:08Z",
+  "source_root": "/home/aur2/erpnext_wiki",
+  "parent_page_id": "28590bd8-88bc-80db-94ae-d6ba6ee6cfb7",
+  "hub": {
+    "id": "30c90bd8-88bc-81e4-8071-f43045525967",
+    "url": "https://www.notion.so/30c90bd888bc81e48071f43045525967",
+    "title": "ERPNext/Frappe Wiki Transfer (2026-02-19) Full Fidelity"
+  },
+  "sections": {
+    "Gemini Research": {
+      "id": "30c90bd8-88bc-81e7-aaf3-ccf9d9efe403",
+      "url": "https://www.notion.so/30c90bd888bc81e7aaf3ccf9d9efe403"
+    },
+    "Root Documents": {
+      "id": "30c90bd8-88bc-817d-afca-c32e91c5f725",
+      "url": "https://www.notion.so/30c90bd888bc817dafcac32e91c5f725"
+    },
+    "Sources": {
+      "id": "30c90bd8-88bc-8197-bd55-dfcbbce89319",
+      "url": "https://www.notion.so/30c90bd888bc8197bd55dfcbbce89319"
+    }
+  },
+  "files": {
+    "ERPNext_Frappe_Industry_Wiki.md": {
+      "title": "ERPNext/Frappe Verticalization Wiki",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81d1-9709-d89527762d88",
+      "url": "https://www.notion.so/30c90bd888bc81d19709d89527762d88",
+      "reference_count": 0,
+      "references": []
+    },
+    "README.md": {
+      "title": "ERPNext Wiki Artifacts",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81d8-a023-df7517b4913c",
+      "url": "https://www.notion.so/30c90bd888bc81d8a023df7517b4913c",
+      "reference_count": 11,
+      "references": [
+        "ERPNext_Frappe_Industry_Wiki.md",
+        "app_boundary_design_primary_secondary.md",
+        "sprint_backlog_3_sprints_primary_secondary.md",
+        "notion_context.md",
+        "external_context.md",
+        "validation_context.md",
+        "pass1_prompt.md",
+        "pass1_output.md",
+        "pass2_prompt.md",
+        "pass2_output.md",
+        "pass3_prompt.md"
+      ]
+    },
+    "app_boundary_design_primary_secondary.md": {
+      "title": "App Boundary Design: Primary + Secondary Bets",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81ad-a0ec-c53fc1e72824",
+      "url": "https://www.notion.so/30c90bd888bc81ada0ecc53fc1e72824",
+      "reference_count": 0,
+      "references": []
+    },
+    "brainstorm_gemini_industries.md": {
+      "title": "brainstorm gemini industries",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-8155-a3f2-d317896f636a",
+      "url": "https://www.notion.so/30c90bd888bc8155a3f2d317896f636a",
+      "reference_count": 0,
+      "references": []
+    },
+    "brainstorm_prompt_industries.md": {
+      "title": "brainstorm prompt industries",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-813e-abda-c7e8c249feaa",
+      "url": "https://www.notion.so/30c90bd888bc813eabdac7e8c249feaa",
+      "reference_count": 0,
+      "references": []
+    },
+    "external_context.md": {
+      "title": "External Context Pack: ERPNext/Frappe (Web + GitHub)",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-818e-aa9e-ff16f57ba6bf",
+      "url": "https://www.notion.so/30c90bd888bc818eaa9eff16f57ba6bf",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass1_universe.md": {
+      "title": "pass1 universe",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-811f-bac1-c403306f9bea",
+      "url": "https://www.notion.so/30c90bd888bc811fbac1c403306f9bea",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass1_universe_prompt.md": {
+      "title": "pass1 universe prompt",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-8182-ad4d-fc524510beed",
+      "url": "https://www.notion.so/30c90bd888bc8182ad4dfc524510beed",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass2_roi_prompt.md": {
+      "title": "pass2 roi prompt",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-817d-b025-c94fdf83111a",
+      "url": "https://www.notion.so/30c90bd888bc817db025c94fdf83111a",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass3_stresstest_prompt.md": {
+      "title": "pass3 stresstest prompt",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-8194-99c3-ec6461ac75e4",
+      "url": "https://www.notion.so/30c90bd888bc819499c3ec6461ac75e4",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass4_top5_exactlist_prompt.md": {
+      "title": "pass4 top5 exactlist prompt",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-81d8-9264-c4e40e314861",
+      "url": "https://www.notion.so/30c90bd888bc81d89264c4e40e314861",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/pass5_stresstest_top5_prompt.md": {
+      "title": "pass5 stresstest top5 prompt",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-81ab-8f92-d6750d883b68",
+      "url": "https://www.notion.so/30c90bd888bc81ab8f92d6750d883b68",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_research/summary.md": {
+      "title": "Gemini Research Summary",
+      "section": "Gemini Research",
+      "id": "30c90bd8-88bc-81ca-bf80-f9e163e4d54a",
+      "url": "https://www.notion.so/30c90bd888bc81cabf80f9e163e4d54a",
+      "reference_count": 3,
+      "references": [
+        "gemini_research/pass4_top5_exactlist_prompt.md",
+        "gemini_research/pass5_stresstest_top5_prompt.md",
+        "ERPNext_Frappe_Industry_Wiki.md"
+      ]
+    },
+    "gemini_roi_pass1.md": {
+      "title": "gemini roi pass1",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-8154-89e3-d6382d6b6fe4",
+      "url": "https://www.notion.so/30c90bd888bc815489e3d6382d6b6fe4",
+      "reference_count": 0,
+      "references": []
+    },
+    "gemini_roi_prompt_1.md": {
+      "title": "gemini roi prompt 1",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-8155-9612-de8b580fa646",
+      "url": "https://www.notion.so/30c90bd888bc81559612de8b580fa646",
+      "reference_count": 0,
+      "references": []
+    },
+    "notion_context.md": {
+      "title": "Notion Context Pack: ERPNext/Frappe (for Wiki Generation)",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-816b-ac9a-de1a46ca4942",
+      "url": "https://www.notion.so/30c90bd888bc816bac9ade1a46ca4942",
+      "reference_count": 0,
+      "references": []
+    },
+    "pass1_output.md": {
+      "title": "ERPNext Verticalization Strategy: Wiki Blueprint",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-813d-ac63-dd9fb2fcb6ac",
+      "url": "https://www.notion.so/30c90bd888bc813dac63dd9fb2fcb6ac",
+      "reference_count": 0,
+      "references": []
+    },
+    "pass1_prompt.md": {
+      "title": "pass1 prompt",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-8110-994a-ee8f41286f73",
+      "url": "https://www.notion.so/30c90bd888bc8110994aee8f41286f73",
+      "reference_count": 0,
+      "references": []
+    },
+    "pass2_output.md": {
+      "title": "ERPNext/Frappe Verticalization Intelligence (Pass 2)",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81be-9c88-c26765181bc5",
+      "url": "https://www.notion.so/30c90bd888bc81be9c88c26765181bc5",
+      "reference_count": 0,
+      "references": []
+    },
+    "pass2_prompt.md": {
+      "title": "pass2 prompt",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81c2-b0d7-f8bff87d9590",
+      "url": "https://www.notion.so/30c90bd888bc81c2b0d7f8bff87d9590",
+      "reference_count": 0,
+      "references": []
+    },
+    "pass3_prompt.md": {
+      "title": "pass3 prompt",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81c6-9ee9-e092e79ce593",
+      "url": "https://www.notion.so/30c90bd888bc81c69ee9e092e79ce593",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/awesome_frappe_outline.txt": {
+      "title": "awesome frappe outline",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81bb-95b8-d5abca98651f",
+      "url": "https://www.notion.so/30c90bd888bc81bb95b8d5abca98651f",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/awesome_frappe_readme.md": {
+      "title": "Awesome Frappe [![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome)",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81ee-8d01-e0e0eed2509e",
+      "url": "https://www.notion.so/30c90bd888bc81ee8d01e0e0eed2509e",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/domain_distribution.py": {
+      "title": "domain distribution",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8174-ab0c-cfd5c6be3765",
+      "url": "https://www.notion.so/30c90bd888bc8174ab0ccfd5c6be3765",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/domain_manufacturing.py": {
+      "title": "domain manufacturing",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81a6-9d41-f9de0b542037",
+      "url": "https://www.notion.so/30c90bd888bc81a69d41f9de0b542037",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/domain_retail.py": {
+      "title": "domain retail",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81de-acb2-c8f3ab1adad2",
+      "url": "https://www.notion.so/30c90bd888bc81deacb2c8f3ab1adad2",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/domain_services.py": {
+      "title": "domain services",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81a9-90ed-dc64c911bdb5",
+      "url": "https://www.notion.so/30c90bd888bc81a990eddc64c911bdb5",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_domains_api.json": {
+      "title": "erpnext domains api",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81ac-add8-dfb0617fc8da",
+      "url": "https://www.notion.so/30c90bd888bc81acadd8dfb0617fc8da",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_domains_list.txt": {
+      "title": "erpnext domains list",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81d9-85e5-da6a3ce7f441",
+      "url": "https://www.notion.so/30c90bd888bc81d985e5da6a3ce7f441",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_modules.txt": {
+      "title": "erpnext modules",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8153-9ea8-c58b63745dbf",
+      "url": "https://www.notion.so/30c90bd888bc81539ea8c58b63745dbf",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_readme.md": {
+      "title": "erpnext readme",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-818c-8fb3-c446b72d2528",
+      "url": "https://www.notion.so/30c90bd888bc818c8fb3c446b72d2528",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_release_latest.json": {
+      "title": "erpnext release latest",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8143-a628-fc8ceb97939a",
+      "url": "https://www.notion.so/30c90bd888bc8143a628fc8ceb97939a",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_root_api.json": {
+      "title": "erpnext root api",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-811d-b1d4-d009eca3f176",
+      "url": "https://www.notion.so/30c90bd888bc811db1d4d009eca3f176",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/erpnext_root_list.txt": {
+      "title": "erpnext root list",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81af-8c5d-cf2e2a399e7b",
+      "url": "https://www.notion.so/30c90bd888bc81af8c5dcf2e2a399e7b",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_crm_readme.md": {
+      "title": "Download the docker-compose file",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81ac-b770-f8c8a9fcd114",
+      "url": "https://www.notion.so/30c90bd888bc81acb770f8c8a9fcd114",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_education_readme.md": {
+      "title": "Download the docker-compose file",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-818e-ad40-ddff34d80d3f",
+      "url": "https://www.notion.so/30c90bd888bc818ead40ddff34d80d3f",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_helpdesk_readme.md": {
+      "title": "Download the docker-compose file",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81f5-b9a6-ffb4581fb344",
+      "url": "https://www.notion.so/30c90bd888bc81f5b9a6ffb4581fb344",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_hrms_readme.md": {
+      "title": "frappe hrms readme",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81f3-bb65-c80c5355f95e",
+      "url": "https://www.notion.so/30c90bd888bc81f3bb65c80c5355f95e",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_lms_readme.md": {
+      "title": "Download the docker-compose file",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8160-a693-dfd5946e2c8d",
+      "url": "https://www.notion.so/30c90bd888bc8160a693dfd5946e2c8d",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_org_repos.json": {
+      "title": "frappe org repos",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81d2-9b03-c80cb54f400c",
+      "url": "https://www.notion.so/30c90bd888bc81d29b03c80cb54f400c",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_org_repos_snippet.txt": {
+      "title": "frappe org repos snippet",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8108-96fd-e2e07bd7f180",
+      "url": "https://www.notion.so/30c90bd888bc810896fde2e07bd7f180",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_readme.md": {
+      "title": "frappe readme",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-812d-9b43-d3371b00bcb3",
+      "url": "https://www.notion.so/30c90bd888bc812d9b43d3371b00bcb3",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_release_latest.json": {
+      "title": "frappe release latest",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81c9-a3a6-f6b7874e8ac5",
+      "url": "https://www.notion.so/30c90bd888bc81c9a3a6f6b7874e8ac5",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/frappe_wiki_readme.md": {
+      "title": "get app",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81d3-9d1e-e15eb34e167d",
+      "url": "https://www.notion.so/30c90bd888bc81d39d1ee15eb34e167d",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_erpnext.json": {
+      "title": "github search erpnext",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-815b-8082-e77c88802fd5",
+      "url": "https://www.notion.so/30c90bd888bc815b8082e77c88802fd5",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_erpnext_snippet.txt": {
+      "title": "github search erpnext snippet",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-815a-9201-c882923211cb",
+      "url": "https://www.notion.so/30c90bd888bc815a9201c882923211cb",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_erpnext_vertical.json": {
+      "title": "github search erpnext vertical",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8123-928b-f53ac79b6e82",
+      "url": "https://www.notion.so/30c90bd888bc8123928bf53ac79b6e82",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_erpnext_vertical_snippet.txt": {
+      "title": "github search erpnext vertical snippet",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-8115-9114-dc6adeab3995",
+      "url": "https://www.notion.so/30c90bd888bc81159114dc6adeab3995",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_frappe.json": {
+      "title": "github search frappe",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81e6-ac00-e2ccaf31a3ef",
+      "url": "https://www.notion.so/30c90bd888bc81e6ac00e2ccaf31a3ef",
+      "reference_count": 0,
+      "references": []
+    },
+    "sources/github_search_frappe_snippet.txt": {
+      "title": "github search frappe snippet",
+      "section": "Sources",
+      "id": "30c90bd8-88bc-81d7-a640-ee0c20f46a40",
+      "url": "https://www.notion.so/30c90bd888bc81d7a640ee0c20f46a40",
+      "reference_count": 0,
+      "references": []
+    },
+    "sprint_backlog_3_sprints_primary_secondary.md": {
+      "title": "First 3 Sprint Backlog (Primary + Secondary Bets)",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-81ea-86ba-c6d827d3e877",
+      "url": "https://www.notion.so/30c90bd888bc81ea86bac6d827d3e877",
+      "reference_count": 0,
+      "references": []
+    },
+    "validation_context.md": {
+      "title": "Validation Context (Live GitHub Checks)",
+      "section": "Root Documents",
+      "id": "30c90bd8-88bc-8110-8c56-ce474b3c36fe",
+      "url": "https://www.notion.so/30c90bd888bc81108c56ce474b3c36fe",
+      "reference_count": 0,
+      "references": []
+    }
+  }
+}

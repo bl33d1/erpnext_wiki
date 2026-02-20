@@ -3,7 +3,15 @@
 ## Primary document
 - `ERPNext_Frappe_Industry_Wiki.md`
   - Refined implementation guide for ERPNext/Frappe verticalization.
-  - Includes architecture, industry catalog, profile examples, agent workflows, prompt templates, roadmap, risk register, expanded "Industry Expansion Atlas", and a ranked Top-5 ROI shortlist excluding previously covered verticals.
+  - Includes architecture, industry catalog, profile examples, agent workflows, prompt templates, roadmap, risk register, expanded "Industry Expansion Atlas", and a multi-pass Gemini-ranked Top-5 ROI shortlist (with stress-test reranking and kill criteria).
+
+## Execution pack (manual design, no Gemini-generated content)
+- `app_boundary_design_primary_secondary.md`
+  - App boundaries and domain architecture for:
+    - Primary bet: Automotive Workshop Chains
+    - Secondary bet: Equipment Rental & Tool Hire
+- `sprint_backlog_3_sprints_primary_secondary.md`
+  - First 3 sprint backlogs (implementation-ready), with IDs, acceptance criteria, story-point sizing, and go/no-go KPIs.
 
 ## Supporting context
 - `notion_context.md`
